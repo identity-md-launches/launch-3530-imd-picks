@@ -1,0 +1,28 @@
+{
+  "result": "PASS",
+  "manifest_entries_checked": 22,
+  "checks": {
+    "emblem": {
+      "bounds": [
+        410,
+        665,
+        1637,
+        1382
+      ],
+      "maximum_radius_px": 710.57,
+      "crop_radius_px": 1024,
+      "transparent": true
+    },
+    "x-profile": "2048 square; fully opaque",
+    "logo": "transparent background confirmed",
+    "logo-slogan": "transparent background confirmed",
+    "monochrome-black": "transparent background confirmed",
+    "monochrome-white": "transparent background confirmed"
+  },
+  "visual_review": [
+    "Primary avatar inspected",
+    "32 px silhouette and node inspected",
+    "Full lockup spelling and slogan inspected"
+  ],
+  "unmet_visual_requirements": []
+}

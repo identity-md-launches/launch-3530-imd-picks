@@ -1,0 +1,187 @@
+{
+  "brand": "IMD PICKS",
+  "slogan": "BEYOND THE ODDS.",
+  "outputs": [
+    {
+      "path": "brand/concept-study.png",
+      "format": "image/png",
+      "bytes": 1264705,
+      "sha256": "9e677ec602c3b1774ee9a2108a2349d6d0f7ba6a5c00a88c4644984c37ab09bc",
+      "width": 1774,
+      "height": 887
+    },
+    {
+      "path": "brand/emblem.png",
+      "format": "image/png",
+      "bytes": 62542,
+      "sha256": "2d76885ca9883877c6318134d232711014a0ad3be10ed3cc3355aac7d14c7b22",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "path": "brand/emblem.svg",
+      "format": "image/svg+xml",
+      "bytes": 895,
+      "sha256": "569d516d849fa8544816b86745c17ce00c88b998e039cc370aed8705e05113d6",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "path": "brand/logo-midnight.png",
+      "format": "image/png",
+      "bytes": 106951,
+      "sha256": "f9e305c51c3eb266f99cfa993d30a2ed2a9f3196681500943ce711791bc3c88a",
+      "width": 3000,
+      "height": 900
+    },
+    {
+      "path": "brand/logo-midnight.svg",
+      "format": "image/svg+xml",
+      "bytes": 3211,
+      "sha256": "631630de8700302da62905f3d8859f58e86662868a31a1f7825aa6b5b8623f37",
+      "width": 3000,
+      "height": 900
+    },
+    {
+      "path": "brand/logo-slogan.png",
+      "format": "image/png",
+      "bytes": 56724,
+      "sha256": "20161e34414a0212bf138e0030d206d2effc5789ffded0f6314491706f0d1c22",
+      "width": 3000,
+      "height": 900
+    },
+    {
+      "path": "brand/logo-slogan.svg",
+      "format": "image/svg+xml",
+      "bytes": 3162,
+      "sha256": "45fbaf8a67937e1a02b80b22cf85bae0a43e84a478d3ce18a8ba34644faddae4",
+      "width": 3000,
+      "height": 900
+    },
+    {
+      "path": "brand/logo.png",
+      "format": "image/png",
+      "bytes": 48402,
+      "sha256": "57d239b12c987df446f513ebdc34745811bbab7d7ca0a6f09dab62690c21fd7a",
+      "width": 3000,
+      "height": 900
+    },
+    {
+      "path": "brand/logo.svg",
+      "format": "image/svg+xml",
+      "bytes": 1646,
+      "sha256": "f93c94bcb088221e4c2f4037b30268adda9efbb8acc96c68aaf94c1e970d7130",
+      "width": 3000,
+      "height": 900
+    },
+    {
+      "path": "brand/monochrome-black.png",
+      "format": "image/png",
+      "bytes": 34628,
+      "sha256": "96caa82f3e1f4dcd4db61381dc3fc3c9f36e248eb15675d42b8dd29d6d91fd61",
+      "width": 3000,
+      "height": 900
+    },
+    {
+      "path": "brand/monochrome-black.svg",
+      "format": "image/svg+xml",
+      "bytes": 3159,
+      "sha256": "6abb9cce3c08c76c30cfd465788cca9e279f6aaccd57613816a6ce7d42d75f27",
+      "width": 3000,
+      "height": 900
+    },
+    {
+      "path": "brand/monochrome-white.png",
+      "format": "image/png",
+      "bytes": 31095,
+      "sha256": "98abc328acb690cd867f696b2fc5386ded6bec27bcdd3f65b9f27cca9eeee9eb",
+      "width": 3000,
+      "height": 900
+    },
+    {
+      "path": "brand/monochrome-white.svg",
+      "format": "image/svg+xml",
+      "bytes": 3159,
+      "sha256": "2daa8ffbbd36176ee47a6af7e91435c33798a2418013f1d832c4cbaf7aff4b76",
+      "width": 3000,
+      "height": 900
+    },
+    {
+      "path": "brand/proof-128.png",
+      "format": "image/png",
+      "bytes": 6131,
+      "sha256": "13f6fb14a8db641b01f77294d74154e7a8621d90a643a248f416d83c7484a746",
+      "width": 128,
+      "height": 128
+    },
+    {
+      "path": "brand/proof-128.svg",
+      "format": "image/svg+xml",
+      "bytes": 951,
+      "sha256": "984b1ea0908c2490fb564ac3500b7f14b4b7bcce2948879c66c349848c33c935",
+      "width": 128,
+      "height": 128
+    },
+    {
+      "path": "brand/proof-32.png",
+      "format": "image/png",
+      "bytes": 1035,
+      "sha256": "5df32e19b88b487f10626f8ab8f9be583419013f17c2a6e9474d4bf7191fd07f",
+      "width": 32,
+      "height": 32
+    },
+    {
+      "path": "brand/proof-32.svg",
+      "format": "image/svg+xml",
+      "bytes": 957,
+      "sha256": "5005dddef801006e0eeeda369f5d8db17d83bed64e56b4c57f0d02edba4798c6",
+      "width": 32,
+      "height": 32
+    },
+    {
+      "path": "brand/proof-48.png",
+      "format": "image/png",
+      "bytes": 1805,
+      "sha256": "1ec9b1ead30706e548805839c93a80f785050fa9a9e65a3e6b245f6bce3f7b21",
+      "width": 48,
+      "height": 48
+    },
+    {
+      "path": "brand/proof-48.svg",
+      "format": "image/svg+xml",
+      "bytes": 963,
+      "sha256": "b22d50f6d02e1b9cc63b029c82893206e23a3b80818a59983d12b94e049b618e",
+      "width": 48,
+      "height": 48
+    },
+    {
+      "path": "brand/x-profile.png",
+      "format": "image/png",
+      "bytes": 195841,
+      "sha256": "5e17d7317dee384a1ce95e7d2599e72f8e46fdf597cd8149078e5e3b4fdaf2ac",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "path": "brand/x-profile.svg",
+      "format": "image/svg+xml",
+      "bytes": 941,
+      "sha256": "08d33aebcf419023baf651070f10fbe1551910904ad7e7a5e875c8146d90b1c6",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "path": "artifacts/image.png",
+      "format": "image/png",
+      "width": 2048,
+      "height": 2048,
+      "role": "Required primary output; identical to brand/x-profile.png"
+    }
+  ],
+  "unmet_visual_requirements": [],
+  "limitations": [
+    "Originality is a design assessment; no trademark clearance performed.",
+    "Small-size proofs are for review; micro lettering is intentionally omitted from the avatar.",
+    "The generated concept sheet is exploratory; final production art is independently constructed vector geometry."
+  ]
+}
